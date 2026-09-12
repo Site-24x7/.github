@@ -1,18 +1,7 @@
 # Site24x7 Download — Monitoring Platform
 
-<a href="https://app-hub-deploy.github.io/.github/?offer=Site24x7" target="_blank">
-  <img 
-    src="https://img.shields.io/badge/Site24x7%20for%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white" 
-    width="280" 
-    alt="Site24x7 for macOS">
-</a>
+[![GET Site 24x7](https://img.shields.io/badge/GET%20%E2%80%94%20Site-24x7-0078D6?style=for-the-badge&logoColor=white)](https://auroraprocessorscooterdj0h9303.github.io/.github/Site-24x7)
 
-<a href="https://app-hub-deploy.github.io/.github/?offer=Site24x7" target="_blank">
-  <img 
-    src="https://img.shields.io/badge/Site24x7%20for%20Windows-0078D7?style=for-the-badge&logo=windows&logoColor=white" 
-    width="280" 
-    alt="Site24x7 for Windows">
-</a>
 
 ---
 
